@@ -1,0 +1,6 @@
+com/invoice/InvoiceFormatterTest.class
+com/invoice/AddressTest.class
+com/invoice/LineItemTest.class
+com/invoice/CustomerTest.class
+com/invoice/ProductTest.class
+com/invoice/InvoiceTest.class
